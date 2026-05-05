@@ -14,6 +14,7 @@ zellij --version
 cargo --version
 go version
 just --version
+bun --version
 ```
 
 Install any that are missing before proceeding.
